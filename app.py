@@ -53,9 +53,9 @@ class BattApp(App):
         self.app.set_bottom((0, 0.7, 0))
         level = power.BatteryLevel()
         if level > 90:
-            self.set_top((0, 0.7, 0))
+            self.app.set_top((0, 0.7, 0))
         elif level > 80:
-            self.set_top((0.5, 0.5, 0))
+            self.app.set_top((0.5, 0.5, 0))
         elif level > 70:
             self.app.set_top((0.4, 0, 0))
         elif level > 60:
