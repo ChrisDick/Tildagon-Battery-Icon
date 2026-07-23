@@ -28,7 +28,7 @@ author = "ChrisDick"
 license = "MIT"
 
 # URL to the repository of your app.
-url = "https://www.github.com/ChrisDick/tildagone"
+url = "https://github.com/ChrisDick/Tildagon-Battery-Icon"
 
 # Description of your app.  Maximum 140 characters!
 description = "Battery level icon app."
@@ -37,4 +37,4 @@ description = "Battery level icon app."
 # increased, we interpret this as a new version being released.
 #
 # Version number must be an integer!
-version = "0.0.2"
+version = "0.0.3"
